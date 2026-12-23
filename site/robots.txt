@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kaindsounds.com/sitemap.xml

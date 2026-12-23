@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2800" height="860" viewBox="0 0 1400 430">
+<title>kaindsounds — reverse logo</title>
+<desc id="desc">Cream and sage kaindsounds tape-reel logo with Sound and Music caption on a forest-green background.</desc>
+<rect width="1400" height="430" fill="#344A3B"/>
+<defs>
+  <mask id="reel-cutouts" maskUnits="userSpaceOnUse" x="0" y="0" width="512" height="512">
+    <rect width="512" height="512" fill="white"/>
+    <path d="M216 73 Q256 58 296 73 L282 128 Q256 118 230 128 Z" fill="black"/>
+    <path d="M105 228 L174 214 Q184 254 214 275 L173 328 Q126 297 105 228 Z" fill="black"/>
+    <path d="M407 228 L338 214 Q328 254 298 275 L339 328 Q386 297 407 228 Z" fill="black"/>
+    <circle cx="256" cy="207" r="29" fill="black"/>
+    <circle cx="256" cy="160" r="7" fill="black"/>
+    <circle cx="210" cy="207" r="7" fill="black"/>
+    <circle cx="302" cy="207" r="7" fill="black"/>
+    <circle cx="256" cy="254" r="7" fill="black"/>
+  </mask>
+</defs>
+<g transform="translate(22 8) scale(.78)"><circle cx="256" cy="207" r="180" fill="#B8C8AF" mask="url(#reel-cutouts)"/>
+<path d="M82 438 C126 438 143 407 181 407 C216 407 225 468 256 468 C287 468 296 407 331 407 C369 407 386 438 430 438" fill="none" stroke="#B8C8AF" stroke-width="13" stroke-linecap="round"/></g>
+<text x="438" y="212" fill="#F3F1E7" font-family="Georgia, 'Times New Roman', serif" font-size="148" letter-spacing="-10">kaind<tspan fill="#B8C8AF">sounds</tspan></text>
+<text x="448" y="284" fill="#F3F1E7" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-style="italic">/kaɪnd/</text>
+<path d="M583 269v24" stroke="#849780" stroke-width="2"/>
+<text x="608" y="284" fill="#C6D0BD" font-family="Georgia, 'Times New Roman', serif" font-size="29" font-style="italic">kind, or kined</text>
+<text x="448" y="358" fill="#B8C8AF" font-family="'Courier New', monospace" font-size="16" letter-spacing="5">SOUND &amp; MUSIC</text>
+</svg>
